@@ -1,3 +1,3 @@
 ### troubleshooting
 
-[access denied](access_denied)
+[permission denied](permission_denied)
